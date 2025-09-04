@@ -1,0 +1,27 @@
+# Lessons
+
+- Use the existing Python venv at `./venv` when running project tools.
+- Include helpful debug info to stderr; keep main output in stdout.
+- When editing files, always read them first.
+- For multi-line git messages in Cursor, write to a file and use `git commit -F <file>`; include "[Cursor] " prefix.
+- Prefer `gpt-4o` for OpenAI LLM operations when needed.
+
+# Scratchpad
+
+Task: Setup project structuur voor tuinman-website in JavaScript met framework en JS-only database. Update README met motivatie en mappenstructuur.
+
+Plan:
+[X] Lees huidige `README.md`
+[ ] Maak basis mappenstructuur aan voor Next.js app
+[ ] Voeg placeholder bestanden toe (app, components, api, db)
+[ ] Update `README.md` met keuze: Next.js + LokiJS en motivatie
+[ ] Noteer voortgang en volgende stappen
+
+Notes:
+- Framework: Next.js (SEO, SSR/SSG, snelle setup, rijk ecosysteem)
+- Database: LokiJS (pure JS, in-memory met persist, simpel voor MVP)
+- Doel: Alleen structuur + documentatie, geen volledige implementatie
+
+Progress:
+- README gelezen.
+- Volgende: mappenstructuur creëren en README uitbreiden.
